@@ -80,7 +80,7 @@ export function Footer() {
       <div className="overflow-hidden rounded-[32px] bg-indigo text-chalk">
         <div className="shell grid gap-12 pt-14 pb-10 lg:grid-cols-[1.1fr_1fr] lg:pt-20">
           <div>
-            <img src="/brand/logo-light.png" alt={site.name} width={902} height={769} loading="lazy" className="mb-10 h-24 w-auto sm:h-28" />
+            <img src="/brand/kaarvya-light.png" alt={site.name} width={1692} height={624} loading="lazy" className="mb-10 h-24 w-auto sm:h-28" />
             <h2 className="display max-w-[14ch] text-[40px] sm:text-[56px]">
               Sunny letters, <span className="text-marigold">10% off</span> the first order.
             </h2>
